@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # The wrapper downloads Gradle from the packages proxy, which needs the proxy token.
-      - uses: JorisJonkers-dev/github-workflows/actions/setup-java-gradle@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+      - uses: JorisJonkers-dev/github-workflows/actions/setup-java-gradle@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
         with:
           java-version: '21.0.13+9.0.LTS'
           packages-proxy-token: ${{ secrets.PACKAGES_PROXY_TOKEN }}

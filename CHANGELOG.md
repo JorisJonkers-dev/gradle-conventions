@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.5](https://github.com/JorisJonkers-dev/gradle-conventions/compare/v0.7.4...v0.7.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency org.jetbrains.kotlin:kotlin-gradle-plugin to v2.4.20 [security] ([#69](https://github.com/JorisJonkers-dev/gradle-conventions/issues/69)) ([9a082d4](https://github.com/JorisJonkers-dev/gradle-conventions/commit/9a082d4ddecb479014761cec7fa5d082e6ac24d9))
+* **deps:** update minor and patch dependencies ([#71](https://github.com/JorisJonkers-dev/gradle-conventions/issues/71)) ([42a8ce4](https://github.com/JorisJonkers-dev/gradle-conventions/commit/42a8ce449b749c1adeddbee4e294216565544f20))
+
 ## [0.7.4](https://github.com/JorisJonkers-dev/gradle-conventions/compare/v0.7.3...v0.7.4) (2026-11-20)
 
 

@@ -19,12 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      # The wrapper downloads Gradle from the packages proxy, which needs the proxy token.
       - uses: JorisJonkers-dev/github-workflows/actions/setup-java-gradle@v1
         with:
           java-version: '21.0.13+9.0.LTS'
-          packages-proxy-token: ${{ secrets.PACKAGES_PROXY_TOKEN }}
-          require-package-proxy: true
       - name: Publish missing Gradle packages
         env:
           GITHUB_ACTOR: ${{ github.actor }}

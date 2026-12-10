@@ -32,14 +32,12 @@ jobs:
     name: JVM CI
     uses: JorisJonkers-dev/github-workflows/.github/workflows/jvm-ci.yml@v1
     with:
-      require-package-proxy: true
       java-version: "21"
       gradle-args: --no-daemon --stacktrace
       lint-gradle-args: assemble detektMain detektTest ktlintCheck validatePlugins
       test-gradle-args: test jacocoTestCoverageVerification
     secrets:
       packages-token: ${{ secrets.GITHUB_TOKEN }}
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
 
   # ---------------------------------------------------------------------------
   # Terminal aggregator. This is the single required check in the ruleset.

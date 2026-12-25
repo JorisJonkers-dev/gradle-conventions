@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.7.5](https://github.com/JorisJonkers-dev/gradle-conventions/compare/v0.7.4...v0.7.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency org.jetbrains.kotlin:kotlin-gradle-plugin to v2.4.20 [security] ([#69](https://github.com/JorisJonkers-dev/gradle-conventions/issues/69)) ([9a082d4](https://github.com/JorisJonkers-dev/gradle-conventions/commit/9a082d4ddecb479014761cec7fa5d082e6ac24d9))
+* **deps:** update dependency org.springframework.boot:spring-boot-gradle-plugin to v4.2.1 ([#80](https://github.com/JorisJonkers-dev/gradle-conventions/issues/80)) ([120695d](https://github.com/JorisJonkers-dev/gradle-conventions/commit/120695d6ea4ca62f3cb8089ae4ee84f6628a344b))
+* **deps:** update minor and patch dependencies ([#71](https://github.com/JorisJonkers-dev/gradle-conventions/issues/71)) ([42a8ce4](https://github.com/JorisJonkers-dev/gradle-conventions/commit/42a8ce449b749c1adeddbee4e294216565544f20))
+* **deps:** update minor and patch dependencies to v2.0.0-alpha.8 ([#77](https://github.com/JorisJonkers-dev/gradle-conventions/issues/77)) ([f569594](https://github.com/JorisJonkers-dev/gradle-conventions/commit/f5695943af1c0910a7d71e8048ffd3cafd371eb4))
+
 ## [0.7.4](https://github.com/JorisJonkers-dev/gradle-conventions/compare/v0.7.3...v0.7.4) (2026-11-20)
 
 
